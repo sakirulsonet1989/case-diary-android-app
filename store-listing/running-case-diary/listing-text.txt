@@ -1,0 +1,21 @@
+App name: Running Case Diary
+
+Short description (80 characters max):
+Interim order extensions, calls to clients, tomorrow's cause list, new drafts.
+
+Full description:
+Running Case Diary is a diary for advocates of the Supreme Court of Bangladesh and the courts below, for the cases you keep running for a long time.
+
+• Running cases: case number, tender number, parties, bench, the petitioner (case owner) and the reference with their mobile numbers.
+• Upload extension orders: attach the order (photo or PDF), enter the date and period, and the app works out the new end date and the last day to file the next extension, leaving out Fridays, Saturdays and holidays you add.
+• Reminders: 30 and 15 days before the interim order ends, on the "file by" day, the day before, the end day, and every few days after it ends until you record the extension. Each reminder has buttons to call the petitioner and the reference.
+• Calls to make: a daily list of whom to call, with one-tap calling and WhatsApp, and a record of calls made.
+• Tomorrow's cause list: every night from 9 pm the app reads the next working day's cause list on the Supreme Court website (every High Court Division bench, the Appellate Division courts and the Chamber Judge) and tells you which of your cases are listed, with court room, serial number and bench, by case number or tender number, including connected matters.
+• New drafts: record each new matter you draft every day, its tender number when filed, the case number when given, the client, fees and next step, and move it to running cases when the interim order is granted.
+• Backup and restore, import from Case diary, and PIN lock.
+
+Everything is kept on your phone only. The app is not made by or connected with the Supreme Court of Bangladesh; it reads the public cause list pages of its website. Always check the official cause list.
+
+Category: Business (or Productivity)
+Contact e-mail: (your e-mail)
+Privacy policy: upload privacy-policy.html to any web host (for example Google Sites) and give its link.

@@ -1,0 +1,2 @@
+-keepclassmembers class bd.runningdiary.app.Bridge { @android.webkit.JavascriptInterface <methods>; }
+-keepattributes JavascriptInterface

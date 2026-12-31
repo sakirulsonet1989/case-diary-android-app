@@ -1,0 +1,27 @@
+APP NAME (max 30)
+Case diary – Advocate's diary
+
+SHORT DESCRIPTION (max 80)
+Private case diary for advocates: hearing dates, interim orders and extensions.
+
+FULL DESCRIPTION
+Case diary is a private diary and case manager for advocates practising in Bangladesh, in the Supreme Court (High Court Division and Appellate Division) and in lower courts and tribunals.
+
+• Every case in one place: case number, parties, bench, court, district, reference person, client, next date and current position.
+• Appellate Division: leave petitions, appeals, review and miscellaneous petitions, with the case they arise out of, the last date to file (allowing for the certified copy), Advocate-on-Record, Judge-in-Chamber orders, and leave status.
+• Judge-in-Chamber list watch: every afternoon the app checks the Appellate Division's Judge-in-Chamber cause list on the Supreme Court website and notifies you when your case, or a connected matter, is listed, with the serial number and result.
+• Daily board: today's and tomorrow's cases, sorted by bench, ready to copy to WhatsApp or SMS.
+• Interim orders: stay, bail, injunction and status quo orders with their end dates. The app works out the "file by" date, skipping Fridays, Saturdays and the court holidays you add.
+• Extension planner: draft the application for extension of an interim order as a Word file (.docx), in your own page layout.
+• Morning reminders for hearings, tasks and interim orders ending.
+• Calendar of hearings, interim orders ending and tasks.
+• Full orders history, tasks, fees and payments for each case.
+• Reference people and phone book, with one-tap call and WhatsApp. Import your Google Contacts.
+• Your own library of laws, sections and decided cases.
+• Quick links to the Supreme Court of Bangladesh website: case search, bench lists, calendar and notices.
+• Private: everything stays on your phone. No account, no ads. Optional PIN lock. Back up and restore with one file.
+
+Case diary is not an official app of the Supreme Court of Bangladesh or of any court. Always check dates against the certified copy of the order.
+
+CATEGORY: Business (or Productivity)
+CONTACT E-MAIL: [your e-mail]

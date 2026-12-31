@@ -1,0 +1,2 @@
+-keepclassmembers class bd.casediary.app.Bridge { @android.webkit.JavascriptInterface <methods>; }
+-keepattributes JavascriptInterface
